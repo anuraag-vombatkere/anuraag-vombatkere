@@ -2,7 +2,7 @@
 
 I'm an IB Diploma student in Singapore who likes taking ideas from a rough sketch to something people can use. I'm most interested in AI, machine learning and technology for people who are often overlooked.
 
-## What I've built
+## Some of what I've built
 
 - **[LumaBand](https://github.com/anuraag-vombatkere/lumaband):** an AI-powered wristband that detects falls among the elderly and texts their caregivers. I was CTO of the team that won Junior Achievement Company of the Year in Singapore and represented the country at the 2026 Asia-Pacific competition in Seoul.
 - **[ApexOS](https://github.com/anuraag-vombatkere/ApexOS):** a planner for IB students, covering deadlines, internal assessments, syllabus progress and grade estimates. Built with Next.js, TypeScript and Supabase.
