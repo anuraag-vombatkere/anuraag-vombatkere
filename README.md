@@ -1,6 +1,6 @@
 # Hi, I'm Anuraag
 
-I'm an IB Diploma student in Singapore who likes taking ideas from a rough sketch to something people can use. I'm most interested in AI, machine learning and technology for people who are often overlooked.
+I'm an IB Diploma student in Singapore who likes taking ideas from a rough sketch to something people can use. I'm most interested in AI, machine learning and technology.
 
 ## Some of what I've built
 
